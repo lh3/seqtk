@@ -1,3 +1,14 @@
+Release 1.7-r137 (1 January 2027)
+---------------------------------
+
+Notable changes:
+
+ * Bugfix: seqtk was still including zlib.h
+
+(1.7: 1 January 2027, r137)
+
+
+
 Release 1.6-r134 (1 January 2027)
 ---------------------------------
 
