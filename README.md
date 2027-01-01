@@ -8,7 +8,9 @@ optionally compressed by gzip. To install `seqtk`,
 git clone https://github.com/lh3/seqtk.git;
 cd seqtk; make
 ```
-The only library dependency is zlib.
+Seqtk bundles [minigz][mgz] for fast gzip decompression. It is dependency-free.
+
+[mgz]: ttps://github.com/lh3/minigz
 
 Seqtk Examples
 --------------

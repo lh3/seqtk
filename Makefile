@@ -4,8 +4,8 @@ BINDIR=/usr/local/bin
 
 all:seqtk
 
-seqtk:seqtk.c khash.h kseq.h
-		$(CC) $(CFLAGS) seqtk.c -o $@ -lz -lm
+seqtk:seqtk.c khash.h kseq.h minigz.h minigz.c
+		$(CC) $(CFLAGS) seqtk.c minigz.c -o $@ -lm
 
 install:all
 		install seqtk $(BINDIR)

@@ -1,3 +1,15 @@
+Release 1.6-r134 (1 January 2027)
+---------------------------------
+
+Notable changes:
+
+ * Improvement: bundle minigz, a fast and lightweight gzip file reader. It is a
+   few times faster than the official zlib.
+
+(1.6: 1 January 2027, r134)
+
+
+
 Release 1.5-r133 (1 June 2025)
 ------------------------------
 
