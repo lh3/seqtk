@@ -10,7 +10,7 @@ cd seqtk; make
 ```
 Seqtk bundles [minigz][mgz] for fast gzip decompression. It is dependency-free.
 
-[mgz]: ttps://github.com/lh3/minigz
+[mgz]: https://github.com/lh3/minigz
 
 Seqtk Examples
 --------------
